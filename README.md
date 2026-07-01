@@ -1,14 +1,4 @@
-"COMPANY*: CODTECH IT SOLUTIONS
 
-*NAME*: NADINDLA BINDU SREE 
-
-"INTERN ID*: CTIS8695
-
-"DOMAIN*: MACHINE LEARNING 
-
-*DURATION: 8 WEEEKS
-
-MENTOR*: NEELA SANTOSH
 
 # CNN-Image-Classification
 This project focuses on developing an image classification system using a Convolutional Neural Network (CNN) implemented with TensorFlow and Keras. Image classification is a fundamental task in computer vision where a model is trained to identify and categorize images into predefined classes. CNNs are among the most effective deep learning architectures for image-related tasks because they automatically learn visual features from raw image data without requiring manual feature extraction.
